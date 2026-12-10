@@ -30,7 +30,7 @@ export default function ServiceIcons({ large = false }) {
     <div className={large ? "services-grid large" : "services-grid"}>
       {services.map((s) => (
         <div key={s.title} className="service">
-          <Image src={s.icon} alt="" width={size} height={size} />
+          <Image src={s.icon} alt="" width={size} height={size} unoptimized />
           <h3>{s.title}</h3>
           <p>{s.text}</p>
         </div>

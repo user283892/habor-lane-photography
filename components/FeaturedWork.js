@@ -1,6 +1,6 @@
-import Image from 'next/image';
-import Link from 'next/link';
-import { portfolio } from '../data/portfolio';
+import Image from "next/image";
+import Link from "next/link";
+import { portfolio } from "../data/portfolio";
 
 export default function FeaturedWork() {
   const featured = portfolio.filter((p) => p.featured);
@@ -15,7 +15,13 @@ export default function FeaturedWork() {
         {featured.map((item) => (
           <div key={item.src} className="featured-item">
             {/* TODO: add sizes once the grid layout is final */}
-            <Image src={item.src} alt={item.alt} fill quality={75} />
+            <Image
+              src={item.src}
+              alt={item.alt}
+              fill
+              quality={90}
+              sizes="(max-width:520px) 100vw, (max-width:860px) 50vw, 33vw"
+            />
             <span className="tag">{item.category}</span>
           </div>
         ))}

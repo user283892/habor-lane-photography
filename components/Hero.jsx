@@ -9,7 +9,7 @@ export default function Hero() {
         alt="Harbour at dusk with warm lights on the water"
         fill
         priority
-        quality={90}
+        quality={75}
         sizes="100vw"
         className="hero-img"
       />
