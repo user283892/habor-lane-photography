@@ -26,3 +26,4 @@ Export photos from Lightroom as PNG at full size so the site always has the best
 - v0.3: removed the Instagram feed from the homepage.
 - v0.4: added the portfolio filters and About page.
 - Launch checklist: domain, analytics, final copy from the studio.
+# habor-lane-photography
