@@ -26,4 +26,4 @@ export default function Hero() {
     </section>
   );
 }
-// for build
+// for build test
