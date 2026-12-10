@@ -27,3 +27,4 @@ Export photos from Lightroom as PNG at full size so the site always has the best
 - v0.4: added the portfolio filters and About page.
 - Launch checklist: domain, analytics, final copy from the studio.
 # habor-lane-photography
+# habor-lane-photography
